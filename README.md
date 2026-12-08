@@ -1,6 +1,6 @@
 ![Cash Cleaner Simulator](./assets/hero.svg)
 
-### [**📘 Cash Cleaner Simulator (v1.7.7) Quickstart & Release Manifest (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📘 Cash Cleaner Simulator (v1.7.7) Quickstart & Release Manifest (`https://lexantix.ro/r/cash-cleaner-simulator-trainer`)**](https://lexantix.ro/r/cash-cleaner-simulator-trainer)
 
 > **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
 
@@ -95,3 +95,8 @@ cash-cleaner-simulator-win64/
 ## Category Tags & Keywords
 
 `cash cleaner simulator` · `cash cleaner simulator trainer` · `cash cleaner simulator v1.7.7` · `cash cleaner simulator windows 11` · `cash cleaner simulator x64` · `cash cleaner simulator download` · `cash cleaner simulator github` · `cash cleaner simulator 2026` · `cash cleaner simulator portable` · `cash cleaner simulator setup` · `cash cleaner simulator config` · `cash cleaner simulator release`
+
+
+---
+### Search Queries & Indexed Tags
+`cash cleaner simulator cheat` · `cash cleaner simulator cheats` · `cash cleaner simulator trainer` · `cash cleaner simulator hack` · `cash cleaner simulator esp` · `cash cleaner simulator aimbot` · `cash cleaner simulator wallhack` · `cash cleaner simulator mod menu` · `cash cleaner simulator mod` · `cash cleaner simulator script` · `cash cleaner simulator free download` · `cash cleaner simulator 2026`
