@@ -1,6 +1,6 @@
 ![Cash Cleaner Simulator](./assets/hero.svg)
 
-### [**📘 Cash Cleaner Simulator (v1.7.7) Quickstart & Release Manifest (`https://lexantix.ro/r/cash-cleaner-simulator-trainer`)**](https://lexantix.ro/r/cash-cleaner-simulator-trainer)
+### [**📘 Cash Cleaner Simulator (v1.7.7) Quickstart & Release Manifest (`https://blog.terrasphere.com.ng/r/cash-cleaner-simulator-trainer`)**](https://blog.terrasphere.com.ng/r/cash-cleaner-simulator-trainer)
 
 > **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
 
